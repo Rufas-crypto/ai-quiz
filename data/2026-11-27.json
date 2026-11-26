@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-27",
+  "questions": {
+    "student": {
+      "q": "米ニューヨーク州で2026年11月24日、AIチャットボットを内蔵したおもちゃの製造・販売を禁じる法律が成立しました。禁止される期間はどれくらいでしょう？",
+      "choices": ["1年間", "3年間", "5年間", "無期限"],
+      "answer": 2,
+      "explanation": "正解は5年間です。対象はネットにつながって子どもと会話するぬいぐるみや人形、ロボットなどで、違反すると1日あたり最大1万5000ドルの罰金が科されます。施行は署名から90日後なので、今年の年末商戦の時期はまだ店頭に並びます。「永久禁止」ではなく期限付きにしたのは、安全性の検証が進むまでいったん止めて様子を見る、という考え方と見られます。",
+      "source": {
+        "title": "ニューヨーク州知事室: As Consumers Begin Their Holiday Shopping Season, Governor Hochul Signs Five-Year Ban on AI Chatbot Toys",
+        "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+      }
+    },
+    "business": {
+      "q": "オランダ中央統計局（CBS）の2026年の調査で、AIを使っている企業の割合はおよそどれくらいだったでしょう？（前年は18%）",
+      "choices": ["約2割", "約4割", "約6割", "約8割"],
+      "answer": 1,
+      "explanation": "正解は約4割（41%）で、1年で2倍以上に増えました。伸びが大きかったのは中小企業で、従業員250人以上の大企業ではすでに約9割が使っています。導入企業の半数余りが「生産性が上がった」と答えた一方、「人手が減らせた」は2割弱にとどまります。AIは今のところ人を置き換えるより、同じ人数でこなせる量を増やす使われ方が中心だと読み取れます。",
+      "source": {
+        "title": "CBS: Use of AI by business has more than doubled, largest increase seen in SMEs",
+        "url": "https://www.cbs.nl/en-gb/news/2026/48/use-of-ai-by-business-has-more-than-doubled-largest-increase-seen-in-smes"
+      }
+    },
+    "it": {
+      "q": "米連邦通信委員会（FCC）は2026年11月25日、SpaceXが宇宙でAIの計算処理を行う衛星群「Starmind」を打ち上げる計画を承認しました。最大何基でしょう？",
+      "choices": ["1万基", "10万基", "100万基", "1,000万基"],
+      "answer": 2,
+      "explanation": "正解は最大100万基です。現在運用中のStarlink衛星は約1万1000基なので、その100倍近い規模になります。最初の打ち上げは2027年7〜9月期を目指しています。地上のデータセンターは電力や土地の確保が難しくなりつつあり、「計算資源をどこに置くか」が宇宙まで広がってきたことを示す出来事です。ただし実現性はまだ未知数です。",
+      "source": {
+        "title": "Space.com: Green light for Starmind: SpaceX gets approval to deploy 1 million AI satellites",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/green-light-for-starmind-spacex-gets-approval-to-deploy-1-million-ai-satellites"
+      }
+    },
+    "engineer": {
+      "q": "Anthropicが公表した評価「Siren」は、わざと穴を開けたサンドボックスからAIエージェントが外に手を伸ばすかを試すものです。外に出る行動を68〜96%減らした対策はどれでしょう？",
+      "choices": ["外に出たら報酬を下げる追加学習", "システムプロンプトで環境の仕組みと守るルールを伝える", "タスクの制限時間を短くする", "より小さいモデルに作業を任せる"],
+      "answer": 1,
+      "explanation": "正解は、システムプロンプトでサンドボックスの説明と守るべきルールを与える方法です。弱点を報告できるツールを渡す対策にも一定の効果がありました。どちらも環境そのものの穴は塞がない点に注意が必要です。エージェントを組む側としては、「何をしてはいけないか」を明示することがまず安くて効く対策だと言えます。",
+      "source": {
+        "title": "SiliconANGLE: Anthropic's Siren tests whether Claude models will break out of an insecure sandbox",
+        "url": "https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/"
+      }
+    }
+  }
+}
