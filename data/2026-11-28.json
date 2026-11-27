@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-28",
+  "questions": {
+    "business": {
+      "q": "米デル・テクノロジーズが11月24日に発表した8〜10月期決算で、AI向けサーバーの売上高は約220億ドルでした。前年同期と比べておよそ何倍になったでしょう？",
+      "choices": ["約1.5倍", "約2倍", "約4倍", "約10倍"],
+      "answer": 2,
+      "explanation": "正解は約4倍（前年同期比291%増）です。会社全体の売上高も約549億ドルと前年の2倍を超え、市場予想を大きく上回りました。私たちが使うAIサービスの裏側では、こうした計算機への巨額の投資が続いています。AIの利用料が今後どう動くかを考えるうえでも、ハードウェア側の需要は見ておきたい指標です。",
+      "source": {
+        "title": "CNBC: Dell earnings beat on AI strength, company authorizes $25 billion buyback",
+        "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html"
+      }
+    },
+    "it": {
+      "q": "デルが11月24日に発表した決算によると、まだ納品していないAIサーバーの注文（受注残）は四半期末時点でどれくらいあったでしょう？",
+      "choices": ["約130億ドル", "約500億ドル", "約1,320億ドル", "約5,000億ドル"],
+      "answer": 2,
+      "explanation": "正解は約1,323億ドルです。この四半期の売上高（約549億ドル）の2倍を超える注文を抱えていることになります。あわせて250億ドルの自社株買い枠も承認されました。ただ、受注残がどれだけ早く売上に変わるかは、GPUなど部品の調達状況にも左右されると見られます。需要の強さと供給の速さは分けて見る必要があります。",
+      "source": {
+        "title": "CNBC: Dell earnings beat on AI strength, company authorizes $25 billion buyback",
+        "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html"
+      }
+    },
+    "engineer": {
+      "q": "AnthropicはMessages APIをPythonからRustへ移しました。先にモデル出力の処理部分だけ移したときはCPU削減が8〜10%にとどまりました。全面移行の理由として説明されたのはどれでしょう？",
+      "choices": ["生成トークンごとに言語間の境界を3回またいでいた", "Pythonの公式サポートが終了するため", "Rustにするとモデルの回答精度が上がるため", "GPUドライバーがRustにしか対応しないため"],
+      "answer": 0,
+      "explanation": "正解は、トークン1つごとにPythonとRustの間を3回行き来していたことです。リクエスト処理の経路ごと作り直した結果、1リクエストあたりのCPUは約70%、メモリは80%以上減り、最初のトークンが返るまでの時間（中央値）も約20%縮みました。部分的な書き換えは境界をまたぐコストで効果が薄れやすく、どこで区切るかの設計が性能を左右するという好例です。",
+      "source": {
+        "title": "TechRepublic: Anthropic Says Claude Helped Rebuild Its API in Rust, Cutting CPU Use by 70%",
+        "url": "https://www.techrepublic.com/article/news-anthropic-claude-messages-api-rust-migration/"
+      }
+    }
+  }
+}
