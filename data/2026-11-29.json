@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "questions": {
+    "student": {
+      "q": "米連邦通信委員会（FCC）は11月25日、スペースXが最大100万基の衛星を打ち上げる計画を承認しました。この衛星は主に何に使われる予定でしょう？",
+      "choices": ["宇宙でAIの計算を行うデータセンター", "スマートフォン向けの通信サービス", "地球の天気の観測", "宇宙ゴミの回収"],
+      "answer": 0,
+      "explanation": "正解は、宇宙でAIの計算を行うデータセンターです。計画は「Starmind」と呼ばれ、電力には太陽光を使う想定です。電気の確保が課題になるAIの計算を、太陽光の豊富な宇宙で行おうという発想と言えます。チャットAIに質問するたび、どこかの計算機が電気を使っていることを思い出させるニュースです。",
+      "source": {
+        "title": "CNBC: SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
+        "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+      }
+    },
+    "business": {
+      "q": "政府の人工知能戦略専門調査会が11月27日にまとめたAI法改正案の骨子では、高性能AIの事業者が国の命令に従わなかった場合、どうなるとされたでしょう？",
+      "choices": ["罰則の対象になる", "社名が公表されるだけ", "国内でのサービス提供が即時禁止される", "特に定めはない"],
+      "answer": 0,
+      "explanation": "正解は、罰則の対象になることです。骨子では、事業者にサイバー攻撃などを防ぐ義務と、重大な事案を国へ報告する義務を課し、国が勧告や命令を出せるようにするとしています。海外の大手AIサービスも念頭に置いた内容です。業務でAIを使う企業にとっても、提供元の安全対策を確かめることが今後の選定基準になっていくと見られます。",
+      "source": {
+        "title": "時事ドットコム: AI法改正で罰則導入へ　サイバー攻撃多発受け",
+        "url": "https://www.jiji.com/jc/article?k=2026112700977&g=pol&m=rss"
+      }
+    },
+    "it": {
+      "q": "FCCがスペースXの衛星データセンター計画「Starmind」に付けた条件で、上限の10%にあたる10万基を配備する期限はいつでしょう？",
+      "choices": ["2028年11月", "2033年11月", "2035年11月", "2040年11月"],
+      "answer": 2,
+      "explanation": "正解は2035年11月です。ほかに、配備開始は2033年11月まで、上限の半分は2038年11月までという段階的な期限も設けられました。アマゾンの衛星部門などは、全数の配備は現実的でないと批判していました。期限付きの承認は、計画だけで軌道を押さえ続けることへの歯止めとも読めます。実現できるかは、大型ロケットで打ち上げ費用をどこまで下げられるかにかかっています。",
+      "source": {
+        "title": "NBC News: SpaceX gets green light to deploy 1 million satellites for data centers in space",
+        "url": "https://www.nbcnews.com/science/space/spacex-fcc-authorizes-1-million-satellites-data-centers-space-rcna611341"
+      }
+    }
+  }
+}
