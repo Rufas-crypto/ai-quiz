@@ -1,4 +1,5 @@
 [
+  { "date": "2026-11-30", "segments": ["student", "business", "it"] },
   { "date": "2026-11-29", "segments": ["student", "business", "it"] },
   { "date": "2026-11-28", "segments": ["business", "it", "engineer"] },
   { "date": "2026-11-27", "segments": ["student", "business", "it", "engineer"] },
